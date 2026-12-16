@@ -1,39 +1,20 @@
-# 🌍 Local Turístico - Landing Page
+# Local Turístico
 
-Este é um projeto de uma Landing Page de turismo desenvolvido como um desafio prático da formação **Rocketseat**. O foco principal foi a aplicação de fundamentos de HTML semântico e estilização avançada com CSS.
+Landing page sobre Busan, na Coreia do Sul, com 3 destinos imperdíveis. Desafio prático da formação **Rocketseat**, seguindo um layout do Figma.
 
-## 🚀 Sobre o Desafio
-O objetivo foi construir uma página de apresentação de um destino turístico, garantindo uma estrutura organizada e um layout visualmente atraente, seguindo fielmente o design proposto no Figma.
+## O que foi praticado
 
-### ✨ Principais funcionalidades e requisitos:
-- **Estrutura Semântica:** Uso de tags como `<header>`, `<section>`, `<main>` e `<footer>`.
-- **Layout Responsivo:** Ajuste de imagens e containers para diferentes visualizações.
-- **Estilização Detalhada:** - Uso de `border-radius` para imagens arredondadas.
-  - Implementação de divisores personalizados (`divider`).
-  - Manipulação de tipografia com `font-weight`, `text-transform` e `font-style`.
-  - Ajuste de proporção de imagens com `object-fit: cover`.
-  - Customização de marcadores de lista usando o pseudo-elemento `::marker`.
+- HTML semântico (`header`, `main`, `section`, `footer`).
+- Layout responsivo e estilização com CSS: `border-radius`, `object-fit: cover`, tipografia e marcadores de lista personalizados (`::marker`).
 
-## 🛠️ Tecnologias Utilizadas
-- **HTML5:** Para a estruturação semântica do conteúdo.
-- **CSS3:** Para definição de cores, fontes, espaçamentos (margin/padding) e alinhamentos.
-- **Figma:** Utilizado como base para o guia de estilo e layout.
+## Tecnologias
 
-## 📸 Estrutura da Página
-A página está organizada da seguinte forma:
-1. **Header:** Título principal com o nome do local em destaque.
-2. **Introdução:** Chamada atrativa e parágrafo descritivo.
-3. **Destaque:** Imagem principal com bordas arredondadas e legenda.
-4. **Atrações:** Seção "Destinos Imperdíveis" com detalhes sobre 3 pontos turísticos específicos.
-5. **Footer:** Rodapé centralizado com informações institucionais.
+HTML5 · CSS3 · Figma (referência de layout)
 
-## 🎨 Destaques Técnicos
-Durante o desenvolvimento, foram aplicadas técnicas para evitar distorção de imagens e garantir a hierarquia visual:
-```css
-/* Exemplo de solução aplicada para imagens */
-img {
-  width: 100%;
-  height: 375px;
-  object-fit: cover;
-  border-radius: 28px;
-}
+## Como rodar
+
+Não precisa instalar nada. Baixe o projeto e abra o `index.html` no navegador.
+
+```bash
+git clone https://github.com/P3nido/Local-Tur-stico-Rocketseat-FullStack.git
+```
